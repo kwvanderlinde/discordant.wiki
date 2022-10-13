@@ -20,21 +20,21 @@ Parameters:
 - server.time
 
 ### Profile scope
-_inherits from Server scope_
+_inherits **Server** scope_
 
 Parameters:
 - `player.uuid`
 - `player.name`
 
 ### Player scope
-_inherits from Profile and DiscordUser scopes_
+_inherits **Profile** scope and **DiscordUser** scope_
 
 Parameters:
 - `player.iconUrl`
 - `player.avatarUrls|<type>` for each configured avatar URL
 
 ### PendingVerification scope
-_inherits from Server scope_
+_inherits **Server** scope_
 
 Parameters:
 - `verification.code`
@@ -53,13 +53,13 @@ Parameters:
 - `player.discordTag`
 
 ### Death scope
-_inherits from Player scope_
+_inherits **Player** scope_
 
 Parameters:
 - `death.message`
 
 ### Chat scope
-_inherits from Player scope_
+_inherits **Player** scope_
 
 Parameters:
 - `chat.message`
