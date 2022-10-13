@@ -2,13 +2,11 @@ Scopes determine which parameters are available to use in messages in `config.js
 
 The scopes `ServerScope` and `PlayerScope` are the most commonly supported.
 
-## List of scopes
-
-### Nil scope
+## Nil scope
 
 _No parameters_
 
-### Server scope
+## Server scope
 
 Parameters:
 - server.name
@@ -19,46 +17,46 @@ Parameters:
 - server.players
 - server.time
 
-### Profile scope
+## Profile scope
 _inherits **Server** scope_
 
 Parameters:
 - `player.uuid`
 - `player.name`
 
-### Player scope
+## Player scope
 _inherits **Profile** scope and **DiscordUser** scope_
 
 Parameters:
 - `player.iconUrl`
 - `player.avatarUrls|<type>` for each configured avatar URL
 
-### PendingVerification scope
+## PendingVerification scope
 _inherits **Server** scope_
 
 Parameters:
 - `verification.code`
 
-### Notification scope
+## Notification scope
 
 Parameters:
 - `notifications.state`
 - `notifications.enablement`
 
-### DiscordUser scope
+## DiscordUser scope
 
 Parameters:
 - `player.discordId`
 - `player.discordName`
 - `player.discordTag`
 
-### Death scope
+## Death scope
 _inherits **Player** scope_
 
 Parameters:
 - `death.message`
 
-### Chat scope
+## Chat scope
 _inherits **Player** scope_
 
 Parameters:
